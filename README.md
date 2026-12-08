@@ -65,6 +65,8 @@ A curated list of resources for side-channel attacks research and implementation
 * [SCA toolbox](https://github.com/AISyLab/side-channel-analysis-toolbox) - Allows known side-channel attacks to be run
 * [SCAAML](https://github.com/google/scaaml) - A deep learning framework dedicated to side-channel attacks
 * [PROLEAD](https://github.com/ChairImpSec/PROLEAD) - A probing-based leakage detection tool for hardware and software
+* [vhf-morse-transmitter-monitor](https://github.com/TA1EEI/vhf-morse-transmitter-monitor) - Browser-based TEMPEST proof-of-concept that generates VHF Morse code emissions via display electromagnetic interference.
+* [CLassD-VHF-Transmitter-Web](https://github.com/TA1EEI/ClassD-VHF-Transmitter-Web) - Browser based proof-of-concept for covert VHF Morse transmission exploiting ultrasonic modulation and Class-D audio amplifier harmonics.
 
 # Hardware
 
